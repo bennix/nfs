@@ -42,3 +42,5 @@
 ## 来源与许可
 
 APEX RUN 是非官方网页赛车游戏。Verona 车身、灯具及驾驶室以 [Leonxlnx 与 Strada 贡献者的 Blender 资产](https://github.com/Leonxlnx/Strada/tree/2b7710444ad44028f7c896d8e9ce86f0b7cb0c6a/art)为基础，经过材质、转向轴、仪表和碰撞适配。植被分层和近景岩石细节参考了该项目的实现。遵循 [MIT 许可](https://github.com/Leonxlnx/Strada/blob/2b7710444ad44028f7c896d8e9ce86f0b7cb0c6a/LICENSE)，版权声明与完整许可已嵌入发布文件。部分环境和路面纹理来自 [Poly Haven](https://polyhaven.com/)，按 CC0 授权。
+
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
